@@ -1,5 +1,3 @@
-# SRC-Link User Manual
-
 ## Key Features
 
 SRC-Link (Secure Reliable Controllable Link) introduces remote, multiperson, secure, reliable and efficient 
