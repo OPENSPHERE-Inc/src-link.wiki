@@ -1,8 +1,8 @@
 # SRC-Link User Manual
 
-## About SRC-Link
-
 ![src-link_usage_image](https://github.com/user-attachments/assets/ef07416a-8d98-4f61-bbf0-416407adec6f)
+
+## About SRC-Link
 
 This OBS Studio plugin allows for a large number of clean-feeds (video streams) sent from a remote location to be input into OBS Studio while switching between them.
 By “large” here, we do not mean 8 or 16, but **in theory 100 or 1,000**.
