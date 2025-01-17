@@ -1,1 +1,0 @@
--> [Proceed to Systemn Requirements](https://github.com/OPENSPHERE-Inc/src-link/wiki/03.-System-Requirements)
