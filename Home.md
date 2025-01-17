@@ -41,3 +41,5 @@ If the host subscribes to a paid subscription plan, the guest can use the free p
 Therefore, when inviting guests to join, you can basically tell him downloading the SRC-Link plugin and have them sign up for a “Free plan” on the SRC-Link Control Panel.
 
 Sign-up and subscription details can be found at [this page](https://src-link.live/subscriptions/plans)
+
+-> [Proceed to Introduction](https://github.com/OPENSPHERE-Inc/src-link/wiki/01.-Introduction)
