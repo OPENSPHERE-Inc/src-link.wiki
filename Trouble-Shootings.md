@@ -23,8 +23,6 @@ Also, do not forget to open the added ports on your NAT router or FW.
 > It is not an error to check if a port is open or not.
 > The port check functionality is planned to be implemented, but it is incomplete and has not been implemented yet.
 
----
-
 ## Guests will be on standby, but will not be active when assigned to a slot (no clean-feed is incoming)
 
 If the guest is in standby and a screenshot is displayed in the SRC-Link Control Panel, but the clean-feed does not reach OBS Studio,
@@ -32,8 +30,6 @@ check that the port is open on the NAT router or FW for the port range set in th
 
 If the port cannot be opened, you should consider [Deploying a Relay Server](https://src-link.live/docs/relay-server).
 If that is not possible, your environment will not allow you to receive clean-feeds.
-
----
 
 ## Periodic clean-feed interruptions.
 
@@ -45,8 +41,6 @@ If the time limit is exceeded, the slot is returned to standby and a 5-minute co
 This limitation is removed when you subscribe to a paid subscription.
 Also, if the guest side subscribes to a paid subscription, the continuous receiving time limit will be removed for that guest.
 
----
-
 ## Guests are not on standby.
 
 The uplink is initially set to interlock with the “virtual Cam” in OBS Studio, so please start the Virtual Cam.
@@ -57,8 +51,6 @@ Start the Virtual Cam when it is ready to send video.
 Other interlock functions can be selected from “Streaming”, “Recording”, “Streaming or Recording”, and “Always ON”.
 
 Please note that “Always ON” starts transmission immediately after OBS Studio is launched.
-
----
 
 ## Stream is unstable
 
@@ -117,8 +109,6 @@ Can only be set on the host side.
 1. Open the source properties of the downlink source and check the “Advanced” checkbox
 2. Set the buffer size in megabytes in “Buffer”.
 3. Click “OK” to close the properties and the downlink will apply. If the member is active at this time, the reconnection will occur with the new settings.
-
----
 
 ## Host and guest are in the same LAN
 
