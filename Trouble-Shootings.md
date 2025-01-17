@@ -2,9 +2,13 @@
 
 ### Receiving...（Blue）
 
+![connecting](https://github.com/user-attachments/assets/143a0bf2-b844-4cd5-be88-fbbc8319a1d5)
+
 The downlink has been successfully created and is waiting for a connection.
 
 ### Input is inactive（Red）
+
+![filler](https://github.com/user-attachments/assets/807c53a0-9fef-4b59-bf45-0b82c17e6db3)
 
 The downlink has not been created properly and is not accepting connections.
 Check the source properties for proper receiver slot source settings.
@@ -13,6 +17,8 @@ This screen is also displayed when the user is not logged in with SRC-Link to be
 In OBS Studio, go to the “Tools” menu -> “SRC-Link Settings” and click the “Login” button to log in.
 
 ### Not enough ports（Red）
+
+![ports-error](https://github.com/user-attachments/assets/ce90ebfa-b2a0-4424-b2e0-523de640b760)
 
 All ports in the port range have been used up and there are no more ports available for allocation.
 
