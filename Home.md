@@ -26,3 +26,7 @@ Sign-up and subscription details can be found at [this page](https://src-link.li
 ---
 
 -> [Proceed to Introduction](https://github.com/OPENSPHERE-Inc/src-link/wiki/01.-Introduction)
+
+or skip it and
+
+-> [Proceed to Host Instruction](https://github.com/OPENSPHERE-Inc/src-link/wiki/04.-Host-Instruction-(Receivers))
