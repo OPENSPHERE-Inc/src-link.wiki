@@ -1,6 +1,6 @@
 # SRC-Link User Manual
 
-![src-link_usage_image](https://github.com/user-attachments/assets/ef07416a-8d98-4f61-bbf0-416407adec6f)
+![src-link_usage_image](https://github.com/user-attachments/assets/830f1e04-9a78-4583-a0bd-12cdd1a03d2d)
 
 ## Get Started
 
